@@ -36,6 +36,7 @@ if [[ -n ${CODESPACE_NAME:-} && -n ${GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN:-}
     printf 'Private desktop: https://%s-6080.%s/vnc.html?autoconnect=1&resize=scale\n' \
         "$CODESPACE_NAME" "$GITHUB_CODESPACES_PORT_FORWARDING_DOMAIN"
 fi
+unset BROWSER
 xdg-settings set default-web-browser firefox.desktop
 xdg-mime default unityhub.desktop x-scheme-handler/unityhub
 if [[ ${UNITY_DESKTOP_CHECK_ONLY:-0} != 1 ]]; then
