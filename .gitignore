@@ -1,0 +1,11 @@
+/Library/
+/Temp/
+/Obj/
+/Logs/
+/UserSettings/
+/Build/
+*.apk
+*.alf
+*.ulf
+*.keystore
+*.jks

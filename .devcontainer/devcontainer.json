@@ -1,0 +1,11 @@
+{
+  "name": "Unity 6 Cloud",
+  "build": {"dockerfile": "Dockerfile"},
+  "remoteUser": "vscode",
+  "hostRequirements": {"cpus": 2, "memory": "8gb", "storage": "32gb"},
+  "forwardPorts": [6080],
+  "portsAttributes": {
+    "6080": {"label": "Unity desktop (private)", "onAutoForward": "silent"}
+  },
+  "otherPortsAttributes": {"onAutoForward": "ignore"}
+}
